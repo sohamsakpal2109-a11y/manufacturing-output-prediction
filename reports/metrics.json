@@ -1,0 +1,65 @@
+{
+  "dataset": {
+    "rows": 1000,
+    "original_columns": 19,
+    "model_features": 19,
+    "numeric_features": [
+      "Injection_Temperature",
+      "Injection_Pressure",
+      "Cycle_Time",
+      "Cooling_Time",
+      "Material_Viscosity",
+      "Ambient_Temperature",
+      "Machine_Age",
+      "Operator_Experience",
+      "Maintenance_Hours",
+      "Temperature_Pressure_Ratio",
+      "Total_Cycle_Time",
+      "Efficiency_Score",
+      "Machine_Utilization"
+    ],
+    "categorical_features": [
+      "Shift",
+      "Machine_Type",
+      "Material_Grade",
+      "Day_of_Week"
+    ],
+    "time_features": [
+      "Hour",
+      "Month"
+    ],
+    "target": "Parts_Per_Hour"
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_rows": 800,
+    "test_rows": 200
+  },
+  "training": {
+    "R2": 0.9239429320519551,
+    "MSE": 11.054082441691307,
+    "RMSE": 3.324768028252694,
+    "MAE": 2.590768571737499
+  },
+  "testing": {
+    "R2": 0.9060171761289515,
+    "MSE": 12.264086514485452,
+    "RMSE": 3.5020117810317903,
+    "MAE": 2.708893975257082
+  },
+  "underperformance": {
+    "threshold_parts_per_hour": 17.7,
+    "precision": 0.967741935483871,
+    "recall": 0.5660377358490566,
+    "f1_score": 0.7142857142857143,
+    "accuracy": 0.88,
+    "definition": "Underperforming means Parts_Per_Hour is below the 25th percentile of training outputs."
+  },
+  "preprocessing": {
+    "numeric_missing_values": "Median imputation fitted on training data",
+    "numeric_scaling": "StandardScaler fitted on training data",
+    "categorical_encoding": "OneHotEncoder(drop='first', handle_unknown='ignore')",
+    "timestamp_processing": "Timestamp converted to Hour and Month"
+  }
+}

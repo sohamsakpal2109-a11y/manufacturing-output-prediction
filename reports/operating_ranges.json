@@ -1,0 +1,80 @@
+{
+  "Injection_Temperature": {
+    "q1": 207.2,
+    "q3": 222.725,
+    "lower": 207.2,
+    "upper": 222.725
+  },
+  "Injection_Pressure": {
+    "q1": 105.9,
+    "q3": 125.825,
+    "lower": 105.9,
+    "upper": 125.825
+  },
+  "Cycle_Time": {
+    "q1": 28.65,
+    "q3": 45.0,
+    "lower": 28.65,
+    "upper": 45.0
+  },
+  "Cooling_Time": {
+    "q1": 10.3,
+    "q3": 13.6,
+    "lower": 10.3,
+    "upper": 13.6
+  },
+  "Material_Viscosity": {
+    "q1": 204.35000000000002,
+    "q3": 295.70000000000005,
+    "lower": 204.35000000000002,
+    "upper": 295.70000000000005
+  },
+  "Ambient_Temperature": {
+    "q1": 20.7,
+    "q3": 25.0,
+    "lower": 20.7,
+    "upper": 25.0
+  },
+  "Machine_Age": {
+    "q1": 4.675,
+    "q3": 11.1,
+    "lower": 4.675,
+    "upper": 11.1
+  },
+  "Operator_Experience": {
+    "q1": 9.8,
+    "q3": 42.675000000000004,
+    "lower": 9.8,
+    "upper": 42.675000000000004
+  },
+  "Maintenance_Hours": {
+    "q1": 45.0,
+    "q3": 55.0,
+    "lower": 45.0,
+    "upper": 55.0
+  },
+  "Temperature_Pressure_Ratio": {
+    "q1": 1.6797499999999999,
+    "q3": 2.035,
+    "lower": 1.6797499999999999,
+    "upper": 2.035
+  },
+  "Total_Cycle_Time": {
+    "q1": 40.875,
+    "q3": 55.2,
+    "lower": 40.875,
+    "upper": 55.2
+  },
+  "Efficiency_Score": {
+    "q1": 0.061,
+    "q3": 0.26525,
+    "lower": 0.061,
+    "upper": 0.26525
+  },
+  "Machine_Utilization": {
+    "q1": 0.192,
+    "q3": 0.522,
+    "lower": 0.192,
+    "upper": 0.522
+  }
+}

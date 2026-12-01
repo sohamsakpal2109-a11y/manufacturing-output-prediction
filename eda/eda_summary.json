@@ -1,0 +1,31 @@
+{
+  "rows": 1000,
+  "columns": 19,
+  "missing_values": {
+    "Material_Viscosity": 20,
+    "Ambient_Temperature": 20,
+    "Operator_Experience": 20
+  },
+  "target_summary": {
+    "mean": 29.2981,
+    "median": 28.2,
+    "min": 5.0,
+    "max": 68.6
+  },
+  "correlation_with_target": {
+    "Parts_Per_Hour": 1.0,
+    "Operator_Experience": 0.30089060334572587,
+    "Efficiency_Score": 0.28679377584805704,
+    "Injection_Temperature": 0.18435272912541004,
+    "Machine_Utilization": 0.17457312245847822,
+    "Injection_Pressure": 0.1603620621389308,
+    "Ambient_Temperature": 0.011812055232545181,
+    "Cooling_Time": 0.0062145894973529014,
+    "Maintenance_Hours": -0.03295540581500943,
+    "Material_Viscosity": -0.0805746161576951,
+    "Temperature_Pressure_Ratio": -0.08611342877655187,
+    "Machine_Age": -0.174518130168225,
+    "Total_Cycle_Time": -0.7928622920403166,
+    "Cycle_Time": -0.819445865167225
+  }
+}

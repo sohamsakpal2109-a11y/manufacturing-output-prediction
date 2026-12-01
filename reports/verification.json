@@ -1,0 +1,22 @@
+{
+  "training_success": true,
+  "eda_generation_success": true,
+  "python_compile_success": true,
+  "fastapi_import_success": true,
+  "prediction_smoke_test_success": true,
+  "required_17_features_present": true,
+  "test_metrics": {
+    "R2": 0.9060171761289514,
+    "MSE": 12.26408651448546,
+    "RMSE": 3.5020117810317912,
+    "MAE": 2.708893975257082
+  },
+  "underperformance_metrics": {
+    "threshold_parts_per_hour": 17.7,
+    "precision": 0.967741935483871,
+    "recall": 0.5660377358490566,
+    "f1_score": 0.7142857142857143,
+    "accuracy": 0.88,
+    "definition": "Underperforming means Parts_Per_Hour is below the 25th percentile of training outputs."
+  }
+}
